@@ -1,0 +1,6 @@
+# the binaries, built by hand
+/webhookery
+/webhookery.exe
+
+# the archives of a release
+/dist/
